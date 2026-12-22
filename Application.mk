@@ -1,4 +1,4 @@
 APP_ABI := arm64-v8a
 APP_PLATFORM := android-24
-APP_STL := c++_shared
+APP_STL := none
 APP_CPPFLAGS := -std=c++20
