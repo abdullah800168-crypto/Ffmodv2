@@ -16,6 +16,10 @@ jobs:
         with:
           ndk-version: r26b
 
+      - name: Clone ImGui
+        run: |
+          git clone --depth 1 https://github.com/ocornut/imgui.git imgui
+
       - name: Build
         run: |
           ndk-build NDK_PROJECT_PATH=. APP_BUILD_SCRIPT=Android.mk NDK_APPLICATION_MK=Application.mk
